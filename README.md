@@ -10,8 +10,6 @@ I'm a full-stack developer working mainly in Python and Go. I build backends, au
 
 Inventory workflows that recover from known API schema changes. The worker persists execution state, validates proposed changes, and waits for approval before applying a repair. An interrupted write can be resumed without duplicating its effect.
 
-<a href="https://github.com/Kouroxsh/Healflow"><img src="https://raw.githubusercontent.com/Kouroxsh/Healflow/main/docs/control-runs.png" alt="Healflow running with sample inventory" width="480"></a>
-
 Python · FastAPI · SQLite
 
 54 local tests passed. [Case study and recovery scenarios](https://github.com/Kouroxsh/Healflow/blob/main/docs/CASE_STUDY.md)
