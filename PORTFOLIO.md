@@ -4,6 +4,7 @@ A selection of existing projects. The sample data below is synthetic, and the re
 
 | Project | Preview | Verification |
 | --- | --- | --- |
+| [Healflow](https://github.com/Kouroxsh/Healflow) | [Self-healing automation case study](https://github.com/Kouroxsh/Healflow/blob/main/docs/CASE_STUDY.md) | 31 local tests; real HTTP simulator and browser-verified recovery, approval and rollback |
 | [shop-sync](https://github.com/Kouroxsh/shop-sync) | [Before and after](https://github.com/Kouroxsh/shop-sync/blob/main/docs/DEMO.md) | 14 tests passed; local sync demo ran |
 | [watcher-bot](https://github.com/Kouroxsh/watcher-bot) | [Polling and notifications](https://github.com/Kouroxsh/watcher-bot/blob/main/docs/DEMO.md) | 46 tests passed; local mock demo ran |
 | [api-admin](https://github.com/Kouroxsh/api-admin) | [Actual admin screenshots and walkthrough](https://github.com/Kouroxsh/api-admin/blob/main/docs/DEMO.md) | Go build, vet, 30 tests and separate HTTP smoke test passed locally; remote CI not confirmed |
