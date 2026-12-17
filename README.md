@@ -6,6 +6,7 @@ I work with Python and Go. I build web apps, Telegram bots and automation tools.
 
 [Portfolio demos and verification](PORTFOLIO.md)
 
+- [Healflow](https://github.com/Kouroxsh/Healflow) — inventory automation with schema repair, approval, durable job execution and rollback. [Case study](https://github.com/Kouroxsh/Healflow/blob/main/docs/CASE_STUDY.md)
 - [Terrat](https://github.com/Kouroxsh/Terrat) — Linux terminal emulator in Go.
 - [api-admin](https://github.com/Kouroxsh/api-admin) — shop REST API and admin panel. [Walkthrough](https://github.com/Kouroxsh/api-admin/blob/main/docs/DEMO.md)
 - [shop-sync](https://github.com/Kouroxsh/shop-sync) — product, price and inventory sync between stores. [Recorded demo](https://github.com/Kouroxsh/shop-sync/blob/main/docs/DEMO.md)
@@ -13,7 +14,7 @@ I work with Python and Go. I build web apps, Telegram bots and automation tools.
 - [subscription-theme](https://github.com/Kouroxsh/subscription-theme) — bilingual subscription interface with RTL support.
 - [corex-tunnel](https://github.com/Kouroxsh/corex-tunnel) — Linux networking utility.
 
-The shop and listing demos use mock data.
+The inventory, shop and listing demos use sample data.
 
 ## Stack
 
