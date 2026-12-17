@@ -1,46 +1,33 @@
 # Kouroxsh
 
-I'm a full-stack developer working mainly in Python and Go. I build backends, automate business processes, and work with AI agents and model fine-tuning.
+Full-stack developer working with Python, Go and AI.
 
-[Email](mailto:nightlandcompany@proton.me) · [Telegram](https://t.me/itz_kouroxsh) · [Portfolio](PORTFOLIO.md)
+I build web applications, APIs, and automation tools — from store integrations and Telegram bots to AI agents.
 
-## Selected work
+### Selected work
 
-### [Healflow](https://github.com/Kouroxsh/Healflow)
+**[Healflow](https://github.com/Kouroxsh/Healflow)** · Python  
+Inventory workflow recovery with schema validation, approval, and transactional rollback.  
+[Case study](https://github.com/Kouroxsh/Healflow/blob/main/docs/CASE_STUDY.md) · 54 local tests
 
-Inventory workflows that recover from known API schema changes. The worker persists execution state, validates proposed changes, and waits for approval before applying a repair. An interrupted write can be resumed without duplicating its effect.
+**[api-admin](https://github.com/Kouroxsh/api-admin)** · Go  
+REST API and admin interface for product, stock and order management.  
+[Walkthrough](https://github.com/Kouroxsh/api-admin/blob/main/docs/DEMO.md) · 30 local tests
 
-Python · FastAPI · SQLite
+**[Terrat](https://github.com/Kouroxsh/Terrat)** · Go  
+Linux terminal emulator. [Releases](https://github.com/Kouroxsh/Terrat/releases)
 
-54 local tests passed. [Case study and recovery scenarios](https://github.com/Kouroxsh/Healflow/blob/main/docs/CASE_STUDY.md)
+### More projects
 
-### [api-admin](https://github.com/Kouroxsh/api-admin)
+[shop-sync](https://github.com/Kouroxsh/shop-sync) — store synchronization  
+[watcher-bot](https://github.com/Kouroxsh/watcher-bot) — Telegram listing alerts  
+[corex-tunnel](https://github.com/Kouroxsh/corex-tunnel) — Linux networking  
+[subscription-theme](https://github.com/Kouroxsh/subscription-theme) — bilingual subscription interface
 
-A shop backend with a REST API, inventory and order management, and a server-rendered admin panel.
+[Portfolio and verification notes](PORTFOLIO.md)
 
-Go · SQLite
+### Contact
 
-30 local tests passed. [Admin interface and API walkthrough](https://github.com/Kouroxsh/api-admin/blob/main/docs/DEMO.md)
+Available for backend, web development and automation projects.
 
-### [Terrat](https://github.com/Kouroxsh/Terrat)
-
-A Linux terminal emulator written in Go.
-
-[Source and releases](https://github.com/Kouroxsh/Terrat/releases)
-
-## Other projects
-
-| Project | What it does |
-| --- | --- |
-| [shop-sync](https://github.com/Kouroxsh/shop-sync) | Product, price and inventory synchronization |
-| [watcher-bot](https://github.com/Kouroxsh/watcher-bot) | Telegram alerts for matching listings |
-| [corex-tunnel](https://github.com/Kouroxsh/corex-tunnel) | Linux networking utility |
-| [subscription-theme](https://github.com/Kouroxsh/subscription-theme) | Bilingual subscription interface with RTL support |
-
-The inventory, shop and listing demos use sample data. [Project verification and walkthroughs](PORTFOLIO.md) details what has been tested.
-
-## Work with me
-
-Open to projects involving backend development, API integrations, web applications and automation.
-
-[Contact me on Telegram](https://t.me/itz_kouroxsh) or [by email](mailto:nightlandcompany@proton.me).
+[Telegram](https://t.me/itz_kouroxsh) · [Email](mailto:nightlandcompany@proton.me)
