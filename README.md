@@ -6,9 +6,9 @@ I build web applications, APIs, and automation tools — from store integrations
 
 ### Selected work
 
-**[Healflow](https://github.com/Kouroxsh/Healflow)** · Python  
+**[Healflow](https://github.com/Kouroxsh/Healflow)** · Python · PostgreSQL  
 Inventory workflow recovery with schema validation, approval, and transactional rollback.  
-[Case study](https://github.com/Kouroxsh/Healflow/blob/main/docs/CASE_STUDY.md) · 54 local tests
+[Case study](https://github.com/Kouroxsh/Healflow/blob/main/docs/CASE_STUDY.md) · 58 PostgreSQL integration tests
 
 **[api-admin](https://github.com/Kouroxsh/api-admin)** · Go  
 REST API and admin interface for product, stock and order management.  
