@@ -4,10 +4,12 @@ I work with Python and Go. I build web apps, Telegram bots and automation tools.
 
 ## Projects
 
+[Portfolio demos and verification](PORTFOLIO.md)
+
 - [Terrat](https://github.com/Kouroxsh/Terrat) — Linux terminal emulator in Go.
-- [api-admin](https://github.com/Kouroxsh/api-admin) — shop REST API and admin panel.
-- [shop-sync](https://github.com/Kouroxsh/shop-sync) — product, price and inventory sync between stores.
-- [watcher-bot](https://github.com/Kouroxsh/watcher-bot) — Telegram alerts for matching listings.
+- [api-admin](https://github.com/Kouroxsh/api-admin) — shop REST API and admin panel. [Walkthrough](https://github.com/Kouroxsh/api-admin/blob/main/docs/DEMO.md)
+- [shop-sync](https://github.com/Kouroxsh/shop-sync) — product, price and inventory sync between stores. [Recorded demo](https://github.com/Kouroxsh/shop-sync/blob/main/docs/DEMO.md)
+- [watcher-bot](https://github.com/Kouroxsh/watcher-bot) — Telegram alerts for matching listings. [Recorded demo](https://github.com/Kouroxsh/watcher-bot/blob/main/docs/DEMO.md)
 - [subscription-theme](https://github.com/Kouroxsh/subscription-theme) — bilingual subscription interface with RTL support.
 - [corex-tunnel](https://github.com/Kouroxsh/corex-tunnel) — Linux networking utility.
 
