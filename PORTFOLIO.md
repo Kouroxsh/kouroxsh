@@ -25,4 +25,4 @@ A selection of existing projects. The sample data below is synthetic, and the re
 - [ ] Add safe, isolated online demos where hosting is available (private browser simulation created; deployment pending).
 - [ ] Add these case links to the personal website.
 
-For project inquiries: [Telegram](https://t.me/itz_kouroxsh) or [email](mailto:nightlandcompany@proton.me).
+For project inquiries: [Telegram](https://t.me/nl_kouroxsh) or [email](mailto:nightlandcompany@proton.me).
