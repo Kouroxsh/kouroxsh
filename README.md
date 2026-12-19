@@ -30,4 +30,4 @@ Linux terminal emulator. [Releases](https://github.com/Kouroxsh/Terrat/releases)
 
 Available for backend, web development and automation projects.
 
-[Telegram](https://t.me/itz_kouroxsh) · [Email](mailto:nightlandcompany@proton.me)
+[Telegram](https://t.me/nl_kouroxsh) · [Email](mailto:nightlandcompany@proton.me)
